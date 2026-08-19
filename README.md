@@ -56,11 +56,11 @@ Significance level:
 
 ## Key Findings
 
-To be completed after analysis.
+The Treatment group achieved a **17.95% conversion rate** compared with **11.87%** for Control, resulting in a **51.2% relative uplift** (+6.08 percentage points). The Chi-Square test confirmed the difference was statistically significant (**χ² = 2141.11, p < 0.001**).
 
 ## Business Recommendation
 
-To be completed after analysis.
+**Recommend the Treatment variant** based on its significantly higher conversion performance. Monitor post-rollout performance and evaluate revenue, retention, AOV, and profit before full-scale implementation.
 
 ## Technologies Used
 
